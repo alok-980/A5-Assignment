@@ -1,0 +1,387 @@
+/* =============================================
+   LOMBOK — Holistic Health & More  |  style.css
+   ============================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #111;
+    background: #fff;
+}
+
+/* ── NAVBAR ─────────────────────────────────── */
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 36px;
+    z-index: 10;
+}
+
+.logo {
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: opacity 0.2s;
+}
+
+.nav-links a:hover {
+    opacity: 0.75;
+}
+
+.nav-links .btn-subscribe {
+    border: 1.5px solid #fff;
+    padding: 8px 18px;
+}
+
+.nav-links .btn-subscribe:hover {
+    background: rgba(255, 255, 255, 0.15);
+    opacity: 1;
+}
+
+/* ── HERO ────────────────────────────────────── */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 500px;
+    background-image: url('https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* dark overlay so text pops */
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 40, 10, 0.25);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+
+.hero-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(4rem, 12vw, 9rem);
+    font-weight: 800;
+    letter-spacing: 6px;
+    line-height: 1;
+    text-shadow: 0 2px 24px rgba(0, 0, 0, 0.18);
+}
+
+.hero-sub {
+    margin-top: 14px;
+    font-size: clamp(0.7rem, 1.8vw, 0.95rem);
+    font-weight: 600;
+    letter-spacing: 5px;
+    opacity: 0.92;
+}
+
+.hero-line {
+    display: block;
+    width: 36px;
+    height: 2.5px;
+    background: #fff;
+    margin: 18px auto 0;
+}
+
+/* ── SHARED SECTION TITLE ────────────────────── */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.6rem, 4vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-align: center;
+    color: #111;
+}
+
+.section-line {
+    display: block;
+    width: 36px;
+    height: 3px;
+    background: #111;
+    margin: 14px auto 0;
+}
+
+/* ── LATEST ARTICLES ─────────────────────────── */
+.articles {
+    padding: 90px 40px 100px;
+    background: #f6f6f6;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 56px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    width: 300px;
+    box-shadow: 0 6px 32px rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.card-img {
+    width: 100%;
+    height: 240px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-body {
+    padding: 28px 24px 36px;
+    text-align: center;
+}
+
+.card-dash {
+    display: block;
+    width: 28px;
+    height: 2.5px;
+    background: #111;
+    margin: 0 auto 22px;
+}
+
+.card-text {
+    font-size: 0.88rem;
+    font-weight: 600;
+    line-height: 1.7;
+    letter-spacing: 0.2px;
+    color: #111;
+}
+
+/* ── ABOUT ───────────────────────────────────── */
+.about {
+    display: flex;
+    min-height: 500px;
+}
+
+.about-img {
+    width: 50%;
+    background-size: cover;
+    background-position: center;
+    flex-shrink: 0;
+}
+
+.about-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 64px;
+    text-align: center;
+}
+
+.about-content .section-line {
+    margin-bottom: 40px;
+}
+
+.about-text {
+    font-size: 0.88rem;
+    line-height: 1.9;
+    color: #111;
+    font-weight: 500;
+    max-width: 480px;
+}
+
+/* ── SUBSCRIBE ───────────────────────────────── */
+.subscribe-section {
+    background: #f6f6f6;
+    padding: 80px 40px 90px;
+    text-align: center;
+}
+
+.sub-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #111;
+}
+
+.sub-desc {
+    margin-top: 14px;
+    font-size: 0.92rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: #111;
+}
+
+.sub-form {
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.email-input {
+    width: 340px;
+    max-width: 90vw;
+    padding: 16px 20px;
+    background: #fff;
+    border: none;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.88rem;
+    color: #555;
+    box-shadow: inset 0 0 0 1px #e0e0e0;
+}
+
+.email-input::placeholder {
+    color: #aaa;
+    letter-spacing: 0.3px;
+}
+
+.btn-submit {
+    padding: 12px 36px;
+    background: transparent;
+    border: 1.5px solid #111;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background 0.22s, color 0.22s;
+}
+
+.btn-submit:hover {
+    background: #111;
+    color: #fff;
+}
+
+/* ── FOOTER ──────────────────────────────────── */
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 32px 60px;
+    background: #fff;
+    border-top: 1px solid #eee;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+.footer-socials a {
+    color: #111;
+    display: flex;
+    align-items: center;
+    transition: opacity 0.2s;
+}
+
+.footer-socials a:hover {
+    opacity: 0.5;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 28px;
+}
+
+.footer-nav a {
+    text-decoration: none;
+    color: #111;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: opacity 0.2s;
+}
+
+.footer-nav a:hover {
+    opacity: 0.5;
+}
+
+/* ── RESPONSIVE ──────────────────────────────── */
+@media (max-width: 900px) {
+    .about {
+        flex-direction: column;
+    }
+
+    .about-img,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-img {
+        height: 340px;
+    }
+
+    .about-content {
+        padding: 48px 32px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 24px;
+        padding: 32px 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 16px 20px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90vw;
+        max-width: 340px;
+    }
+}
